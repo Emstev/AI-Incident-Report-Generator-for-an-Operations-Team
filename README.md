@@ -8,26 +8,6 @@ Built on **Amazon Bedrock** with **prompt engineering**, **Bedrock Prompt Manage
 
 ![Incident Desk web page](docs/screenshots/01-incident-desk.png)
 
----
-
-## Table of contents
-
-1. [The problem](#-the-problem)
-2. [The solution](#-the-solution)
-3. [Architecture](#%EF%B8%8F-architecture)
-4. [Prompt engineering: three versions](#-prompt-engineering-three-versions)
-5. [Results: which prompt won](#-results-which-prompt-won)
-6. [Cost estimate](#-cost-estimate)
-7. [Tech stack](#%EF%B8%8F-tech-stack)
-8. [Repository structure](#-repository-structure)
-9. [Prerequisites](#-prerequisites)
-10. [Setup guide](#-setup-guide)
-11. [Safety controls](#%EF%B8%8F-safety-controls)
-12. [Troubleshooting](#-troubleshooting)
-13. [Clean up](#-clean-up)
-14. [Lessons learned](#-lessons-learned)
-
----
 
 ## The problem
 
